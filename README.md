@@ -1,0 +1,2 @@
+# DataPlatform_DE25_Rikard_Oledal_Lecture6
+DataPlatform course at STI
